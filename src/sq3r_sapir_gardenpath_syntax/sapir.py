@@ -1,4 +1,4 @@
-"""YELLOW #27 Lexicon: Sapir-Whorf agency & precision lexical frame analyzer."""
+"""Lexicon: Sapir-Whorf agency & precision lexical frame analyzer."""
 
 from __future__ import annotations
 

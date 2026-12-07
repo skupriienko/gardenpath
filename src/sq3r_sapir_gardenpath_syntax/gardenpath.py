@@ -1,4 +1,4 @@
-"""YELLOW #98 Syntax: Garden-Path syntactic ambiguity detector."""
+"""Syntax: Garden-Path syntactic ambiguity detector."""
 
 from __future__ import annotations
 

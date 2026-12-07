@@ -1,4 +1,4 @@
-"""BLUE #6 Skeleton: SQ3R structural pre-reading map & question extractor."""
+"""Skeleton: SQ3R structural pre-reading map & question extractor."""
 
 from __future__ import annotations
 
