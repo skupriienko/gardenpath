@@ -26,6 +26,12 @@ classifiers = [
 sq3r-sapir-gardenpath-syntax = "sq3r_sapir_gardenpath_syntax.cli:main"
 sq3r-sapir-gardenpath-syntax-mcp = "sq3r_sapir_gardenpath_syntax.mcp_server:main"
 
+[project.urls]
+Homepage = "https://github.com/skupriienko/sq3r-sapir-gardenpath-syntax"
+Repository = "https://github.com/skupriienko/sq3r-sapir-gardenpath-syntax.git"
+Interactive_Lab = "https://skupriienko.github.io/sq3r-sapir-gardenpath-syntax/"
+Issues = "https://github.com/skupriienko/sq3r-sapir-gardenpath-syntax/issues"
+
 [tool.setuptools.packages.find]
 where = ["src"]
 

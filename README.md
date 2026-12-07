@@ -1,29 +1,73 @@
-# `sq3r-sapir-gardenpath-syntax`
+# sq3r-sapir-gardenpath-syntax
 
-Zero-dependency Python toolkit combining four structural reading & linguistic precision engines:
+[![CI](https://github.com/skupriienko/sq3r-sapir-gardenpath-syntax/actions/workflows/ci.yml/badge.svg)](https://github.com/skupriienko/sq3r-sapir-gardenpath-syntax/actions/workflows/ci.yml) ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg) ![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-green.svg)
 
-1. **Skeleton (`sq3r.py`)**: SQ3R structural pre-reading map & question extractor for specs and papers.
-2. **Lexicon (`sapir.py`)**: Sapir-Whorf agency/precision lexical frame analyzer (passive/hedging vs active/precise).
-3. **Syntax (`gardenpath.py`)**: Garden-Path syntactic ambiguity detector in requirements & technical prose.
-4. **Nosov's Transpiler (`nosov.py`)**: Isomorphic mental-model analogy generator for complex code and math concepts.
+Zero-dependency SQ3R structural pre-reader, Sapir-Whorf lexical agency analyzer, garden-path ambiguity detector, and analogy generator.
 
-## CLI Usage
+## Why It Exists & Architecture
+
+Dense technical specifications and prompts often hide syntactic ambiguity, passive-voice evasion, and buried structure. `sq3r-sapir-gardenpath-syntax` extracts structural reading maps (SQ3R), measures lexical agency and precision, flags garden-path sentences before they misroute readers or LLMs, and generates clarifying analogies.
+
+### Module Layout
+
+- `sq3r.py` — Structural pre-reading map and question extractor.
+- `sapir.py` — Lexical agency and precision frame analyzer.
+- `gardenpath.py` — Syntactic garden-path ambiguity detector.
+- `nosov.py` — Structural analogy generator for complex technical concepts.
+- `cli.py` & `mcp_server.py` — CLI (`sq3r`, `sapir`, `garden-path`, `analogy`) and MCP server.
+
+## Installation
 
 ```bash
-sq3r-sapir-gardenpath-syntax sq3r path/to/spec.md --json
-sq3r-sapir-gardenpath-syntax sapir path/to/doc.md --json
-sq3r-sapir-gardenpath-syntax garden-path path/to/requirements.md --json
-sq3r-sapir-gardenpath-syntax analogy recursion --domain cooking --json
-sq3r-sapir-gardenpath-syntax selftest --json
-sq3r-sapir-gardenpath-syntax version --json
+pip install "git+https://github.com/skupriienko/sq3r-sapir-gardenpath-syntax.git"
 ```
 
-## MCP Server (`2026-07-28` stdio JSON-RPC 2.0)
+## Quickstart
 
-Start via `sq3r-sapir-gardenpath-syntax-mcp` (4 MiB payload guard).
+### CLI
 
-Tools:
-- `sq3r_extract_skeleton`: Extract SQ3R structural heading map and survey questions from Markdown.
-- `sapir_analyze_lexicon`: Score agency, precision, passive voice, and hedging in prose.
-- `gardenpath_detect_ambiguity`: Detect garden-path syntactic traps and attachment ambiguities.
-- `nosov_generate_analogy`: Generate isomorphic mental-model analogies across domains.
+```bash
+sq3r-sapir-gardenpath-syntax sq3r --text "# Architecture\nOverview of the pipeline."
+sq3r-sapir-gardenpath-syntax garden-path --text "The complex houses married and single soldiers."
+sq3r-sapir-gardenpath-syntax selftest
+```
+
+Available CLI subcommands: `sq3r`, `sapir`, `garden-path`, `analogy`, `selftest`, `version`.
+
+### Python API
+
+```python
+from sq3r_sapir_gardenpath_syntax.gardenpath import detect_garden_path
+
+findings = detect_garden_path("The old man the boat.")
+print(findings)
+```
+
+### MCP Server (Stdio JSON-RPC 2.0)
+
+```json
+{
+  "mcpServers": {
+    "sq3r-sapir-gardenpath-syntax": {
+      "command": "sq3r-sapir-gardenpath-syntax-mcp",
+      "args": []
+    }
+  }
+}
+```
+
+Exposed MCP tools: `sq3r_extract_skeleton`, `sapir_analyze_lexicon`, `gardenpath_detect_ambiguity`, `nosov_generate_analogy`.
+
+All MCP tools communicate over newline-delimited JSON-RPC 2.0 on `stdio` with deterministic outputs and zero external network calls.
+
+## Development & Verification
+
+```bash
+pytest -q
+```
+
+See [SECURITY.md](SECURITY.md) for vulnerability reporting.
+
+## License
+
+Licensed under **Apache-2.0**. See [LICENSE](LICENSE) for details.
