@@ -3,15 +3,15 @@ requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "sq3r-sapir-gardenpath-syntax"
-version = "0.1.0"
-description = "Zero-dependency SQ3R structural pre-reading map & question extractor, Sapir-Whorf agency/precision lexical frame analyzer, Garden-Path syntactic ambiguity detector, and Nosov isomorphic analogy transpiler."
+name = "gardenpath"
+version = "0.1.1"
+description = "Catch ambiguous specs, passive-voice evasion, and dense unreadable docs before they misroute engineers or LLMs: SQ3R structural mapper, Sapir-Whorf lexical agency scorer, garden-path syntax detector, and analogy transpiler."
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.11"
 dependencies = []
 authors = [
-    { name = "Serhii Kupriienko" }
+    { name = "Serhii Kupriienko", email = "61395455+skupriienko@users.noreply.github.com" }
 ]
 keywords = ["sq3r", "sapir-whorf", "garden-path", "syntax", "analogy", "nlp", "mcp"]
 classifiers = [
@@ -23,14 +23,14 @@ classifiers = [
 ]
 
 [project.scripts]
-sq3r-sapir-gardenpath-syntax = "sq3r_sapir_gardenpath_syntax.cli:main"
-sq3r-sapir-gardenpath-syntax-mcp = "sq3r_sapir_gardenpath_syntax.mcp_server:main"
+gardenpath = "gardenpath.cli:main"
+gardenpath-mcp = "gardenpath.mcp_server:main"
 
 [project.urls]
-Homepage = "https://github.com/skupriienko/sq3r-sapir-gardenpath-syntax"
-Repository = "https://github.com/skupriienko/sq3r-sapir-gardenpath-syntax.git"
-Interactive_Lab = "https://skupriienko.github.io/sq3r-sapir-gardenpath-syntax/"
-Issues = "https://github.com/skupriienko/sq3r-sapir-gardenpath-syntax/issues"
+Homepage = "https://github.com/skupriienko/gardenpath"
+Repository = "https://github.com/skupriienko/gardenpath.git"
+Interactive_Lab = "https://skupriienko.github.io/gardenpath/"
+Issues = "https://github.com/skupriienko/gardenpath/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -1,4 +1,4 @@
-"""Typed data models for sq3r-sapir-gardenpath-syntax."""
+"""Typed data models for gardenpath."""
 
 from __future__ import annotations
 

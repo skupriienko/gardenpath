@@ -1,4 +1,4 @@
-"""MCP 2026-07-28 stdio JSON-RPC 2.0 server for sq3r-sapir-gardenpath-syntax."""
+"""MCP 2026-07-28 stdio JSON-RPC 2.0 server for gardenpath."""
 
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ from .sapir import analyze_sapir_lexicon
 from .sq3r import extract_sq3r_skeleton
 
 MCP_PROTOCOL_VERSION = "2026-07-28"
-SERVER_NAME = "sq3r-sapir-gardenpath-syntax-mcp"
+SERVER_NAME = "gardenpath-mcp"
 SERVER_VERSION = __version__
 MAX_PAYLOAD_BYTES = 4 * 1024 * 1024  # 4 MiB payload guard
 

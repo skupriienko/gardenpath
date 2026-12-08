@@ -1,10 +1,10 @@
-"""Mutation-sensitivity tests for sq3r-sapir-gardenpath-syntax."""
+"""Mutation-sensitivity tests for gardenpath."""
 
 from __future__ import annotations
 
 import pytest
 
-from sq3r_sapir_gardenpath_syntax import (
+from gardenpath import (
     analyze_sapir_lexicon,
     detect_gardenpath_ambiguity,
     generate_isomorphic_analogy,

@@ -1,8 +1,8 @@
-"""Unit tests for sq3r-sapir-gardenpath-syntax."""
+"""Unit tests for gardenpath."""
 
 from __future__ import annotations
 
-from sq3r_sapir_gardenpath_syntax import (
+from gardenpath import (
     analyze_sapir_lexicon,
     detect_gardenpath_ambiguity,
     extract_sq3r_skeleton,

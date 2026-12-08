@@ -1,16 +1,16 @@
-"""Fuzz tests for sq3r-sapir-gardenpath-syntax."""
+"""Fuzz tests for gardenpath."""
 
 from __future__ import annotations
 
 import json
 import random
 
-from sq3r_sapir_gardenpath_syntax import (
+from gardenpath import (
     analyze_sapir_lexicon,
     detect_gardenpath_ambiguity,
     extract_sq3r_skeleton,
 )
-from sq3r_sapir_gardenpath_syntax.mcp_server import MAX_PAYLOAD_BYTES, handle_raw_line
+from gardenpath.mcp_server import MAX_PAYLOAD_BYTES, handle_raw_line
 
 
 def test_fuzz_text_analyzers_never_crash() -> None:

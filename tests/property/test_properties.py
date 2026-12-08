@@ -1,10 +1,10 @@
-"""Property-based invariant tests for sq3r-sapir-gardenpath-syntax."""
+"""Property-based invariant tests for gardenpath."""
 
 from __future__ import annotations
 
 import random
 
-from sq3r_sapir_gardenpath_syntax import (
+from gardenpath import (
     SUPPORTED_DOMAINS,
     analyze_sapir_lexicon,
     extract_sq3r_skeleton,

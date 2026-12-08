@@ -6,8 +6,8 @@ import io
 import json
 from pathlib import Path
 
-from sq3r_sapir_gardenpath_syntax.cli import main as cli_main
-from sq3r_sapir_gardenpath_syntax.mcp_server import (
+from gardenpath.cli import main as cli_main
+from gardenpath.mcp_server import (
     MCP_PROTOCOL_VERSION,
     TOOLS,
     serve_stdio,
