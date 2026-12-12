@@ -15,7 +15,7 @@ from .nosov import SUPPORTED_DOMAINS, generate_isomorphic_analogy
 from .sapir import analyze_sapir_lexicon
 from .sq3r import extract_sq3r_skeleton
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 
 __all__ = [
     "__version__",
