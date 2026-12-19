@@ -21,6 +21,7 @@ gardenpath --help
 
 ```python
 """Quickstart example for gardenpath."""
+
 from gardenpath import (
     analyze_sapir_lexicon,
     detect_gardenpath_ambiguity,
